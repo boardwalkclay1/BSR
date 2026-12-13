@@ -3,27 +3,27 @@
 
   "visuals": {
     "vinyl": {
-      "src": "/radio/img/puffy/puff-look.jpg",
+      "src": "/img/puff/puff-look.jpg",
       "rotate": true
     },
 
     "puff": {
-      "src": "/radio/img/puffy/puff-city-skate.jpg",
+      "src": "/img/puff/puff-city-skate.jpg",
       "rotate": false
     },
 
     "visual3": {
-      "src": "/radio/img/puffy/puff-smiles.jpg",
+      "src": "/img/puff/puff-smiles.jpg",
       "rotate": false
     },
 
     "visual4": {
-      "src": "/radio/img/puffy/puff-listen.jpg",
+      "src": "/img/puff/puff-listen.jpg",
       "rotate": false
     },
 
     "visual5": {
-      "src": "/radio/img/puffy/puffy-puff.jpg",
+      "src": "/img/puff/puffy-puff.jpg",
       "rotate": false
     }
   }
